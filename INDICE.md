@@ -1,33 +1,35 @@
-[Portada](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Portada)
+[Home] (https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki)
 
-[Lista de Cambios](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Lista-de-Cambios)
+[Portada](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/PORTADA)
 
-[Índice](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Indice)
+[Lista de Cambios](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/LISTA-DE-CAMBIOS)
 
-[Lista de Figuras](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Lista-de-Figuras)
+[Índice](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/INDICE)
 
-[Lista de Tablas](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/Lista-de-Tablas)
+[Lista de Figuras](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/LISTA-DE-FIGURAS)
 
-[1 Introduccion](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/1-Introduccion)
+[Lista de Tablas](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/lISTA-DE-TABLAS)
 
-[2 Participantes en el proyecto](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/2-Participantes-en-el-Proyecto)
+[1 Introduccion](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/1-INTRODUCCION)
 
-[3 Descripcion del sistema actual](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/3-Descripcion-del-sistema-actual)
+[2 Participantes en el proyecto](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/2-PARTICIPANTES-DEL-PROYECTO)
 
-[4 Objetivo del Sistema](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/4-Objetivo-del-Sistema)
+[3 Descripcion del sistema actual](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/3-DESCRIPCION-DEL-TEMA-ACTUAL)
 
-[5 Catalogo de requisitos del Sistema](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/5-Catalogo-de-requisitos-del-Sistema)
+[4 Objetivo del Sistema](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/4-OBJETIVO-DEL-SISTEMA)
 
-[5.1 Requisitos de almacenamiento de información](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/5.1-Requisitos-de-almacenamiento-de-informaci%C3%B3n)
+[5 Catalogo de requisitos del Sistema](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/5-CATALOGO-DE-RQUISITOS-DEL-SISTEMA)
 
-[5.2 Requisitos funcionales](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/5.-2-Requisitos-funcionales)
+[5.1 Requisitos de almacenamiento de información](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/5.1-REQUISITOS-DE-ALMACENAMIENTO-DE-INFORMACI%C3%93N)
 
-[5.2.1 Diagrama de casos de uso](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/5.2.1-diagrama-de-casos-de-uso)
+[5.2 Requisitos funcionales](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/5.2-REQUISITOS-FUNCIONALES)
 
-[5.2.2 Definicion de actores](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/5.2.2-Definicion-de-actores)
+[5.2.1 Diagrama de casos de uso](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/5.2.1-DIAGRAMA-DE-CASOS-DE-USO)
 
-[5.2.3 Casos de usos del Sistema](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/5.2.3-Casos-de-uso-del-Sistema)
+[5.2.2 Definicion de actores](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/5.2.2-DEFINICION-DE-ACTORES)
 
-[5.3 Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/5.3-Requisitos-no-funcionales)
+[5.2.3 Casos de usos del Sistema](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/5.2.3-CASOS-DE-USOS-DEL-SISTEMA)
 
-[6 Matriz de rastreabilidad objetivos/requisitos](https://github.com/SistemasTecTlaxiaco/-ServiTlax/wiki/6-Matriz-de-rastreabilidad-objetivos-requisitos)
+[5.3 Requisitos no funcionales](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/5.3-REQUISITOS-NO-FUNCIONALES)
+
+[6 Matriz de rastreabilidad objetivos/requisitos](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/6-MATRIZ-DE-RATREABILIDAD-OBJETIVOS-REQUISITOS)
