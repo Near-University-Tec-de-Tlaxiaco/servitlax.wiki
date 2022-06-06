@@ -1,4 +1,4 @@
-[Home] (https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki)
+[Home](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki)
 
 [Portada](https://github.com/Near-University-Tec-de-Tlaxiaco/servitlax/wiki/PORTADA)
 
