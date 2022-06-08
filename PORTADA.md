@@ -11,7 +11,7 @@
 > ### DOCUMENTO FINAL DEL PROYECTO
 > ### Carrera: Ingeniera en Sistemas Computacionales
 > ### TLAXIACO, OAX A 02 DE JUNIO DEL 2022.
-> ### Realizado por: sERVITLAX
+> ### Realizado por: SERVITLAX
 
 ***
  
