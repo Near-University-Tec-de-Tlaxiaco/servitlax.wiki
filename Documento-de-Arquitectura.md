@@ -1,6 +1,7 @@
 # 1. Diagrama de Clases
-![Diagrama de clases](https://user-images.githubusercontent.com/67558921/173430592-b64c13eb-48cf-4551-9dad-0e8762ae6327.png)
 
+
+![Diagrama de clases](https://user-images.githubusercontent.com/67558921/173629786-aa032ded-017c-4f6c-b76f-e9d680e52ad0.png)
 
 ***
 # 2. Metodología de Desarrollo 
