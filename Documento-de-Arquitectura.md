@@ -13,8 +13,7 @@
 ![Codificacion del Contrato 3](https://user-images.githubusercontent.com/67558921/173877599-b29a5bdb-f3ea-42f3-a83f-61f01ef488b4.png)
 
 ***
-# Sprint 4
-## Pruebas
+# 4. Pruebas
 
 ***
-# Conclusión
+# 5. Conclusión
