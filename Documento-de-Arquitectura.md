@@ -20,6 +20,9 @@
 
 ***
 # 4. Pruebas
+![image](https://user-images.githubusercontent.com/67558921/173919490-1d13ce71-d93a-47e8-8dff-2ac0fc2784d4.png)
+![image](https://user-images.githubusercontent.com/67558921/173919617-b669831a-de47-430f-88a7-5cf07d10741a.png)
 
 ***
 # 5. Conclusión
+Hemos llegado a la conclusion que los contratos inteligentes nos facilitan cumplir y ejecutar acuerdos registrados, aunque en un contrato inteligente haber tantas estipulaciones como sea necesario para satisfacer a los participantes con la seguridad de que la tarea se completará satisfactoriamente. Para establecer los términos, los participantes deben determinar cómo se representan las transacciones. como se usa la web 3.0 esto hace que sea mas seguro  
